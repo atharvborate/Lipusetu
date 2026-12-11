@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="court-vignette" cx="50%" cy="50%" r="50%">
+      <stop offset="65%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#3b2715" stop-opacity="0.36" />
+    </radialGradient>
+  </defs>
+
+  <!-- Parchment Base -->
+  <rect x="20" y="20" width="760" height="1060" rx="4" fill="#f3e6cd" stroke="#96774e" stroke-width="2.5" />
+  <rect x="20" y="20" width="760" height="1060" rx="4" fill="url(#court-vignette)" />
+
+  <!-- Top Inscription & Stamp -->
+  <g transform="translate(400, 110)">
+    <circle cx="0" cy="0" r="38" fill="#841b1b" stroke="#500e0e" stroke-width="2"/>
+    <text text-anchor="middle" y="-4" font-family="serif" font-size="10" font-weight="bold" fill="#fff3e0">पुणे धर्मसभा</text>
+    <text text-anchor="middle" y="12" font-family="serif" font-size="9" fill="#fff3e0">न्यायाधीश</text>
+  </g>
+  <text x="400" y="180" text-anchor="middle" font-family="serif" font-weight="bold" font-size="16" fill="#36291a">॥ महजर निकालपत्र - पाण्याचा तंटानिवाडा ॥</text>
+
+  <!-- Cursive Modi Court Rows -->
+  <g fill="none" stroke="#221b16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 240 C 230 235, 380 242, 530 236 C 610 240, 660 235, 700 240" />
+    <path d="M115 240 Q 150 275, 185 240 Q 230 280, 270 240 Q 320 275, 360 240 Q 410 280, 450 240" />
+
+    <path d="M95 300 C 210 295, 360 302, 510 296 C 600 300, 650 295, 695 300" />
+    <path d="M110 300 Q 145 335, 180 300 Q 225 340, 265 300 Q 310 335, 350 300 Q 395 340, 435 300" />
+
+    <path d="M100 360 C 230 355, 370 362, 520 356 C 610 360, 660 355, 700 360" />
+    <path d="M115 360 Q 150 395, 185 360 Q 230 400, 270 360 Q 320 395, 360 360 Q 410 400, 450 360" />
+
+    <path d="M95 420 C 210 415, 350 422, 500 416 C 590 420, 650 415, 695 420" />
+    <path d="M110 420 Q 145 455, 180 420 Q 225 460, 265 420 Q 315 455, 355 420 Q 405 460, 445 420" />
+
+    <path d="M100 480 C 220 475, 360 482, 510 476 C 600 480, 650 475, 695 480" />
+    <path d="M115 480 Q 150 515, 185 480 Q 230 520, 270 480 Q 320 515, 360 480 Q 410 520, 450 480" />
+
+    <path d="M95 540 C 200 535, 340 542, 480 536 C 570 540, 640 535, 690 540" />
+    <path d="M110 540 Q 140 575, 175 540 Q 220 580, 260 540 Q 310 575, 350 540 Q 400 580, 440 540" />
+
+    <path d="M100 600 C 210 595, 350 602, 490 596 C 580 600, 650 595, 695 600" />
+    <path d="M115 600 Q 150 635, 185 600 Q 230 640, 270 600 Q 320 635, 360 600" />
+  </g>
+
+  <!-- Panchas Attestation Section -->
+  <g transform="translate(100, 720)">
+    <rect x="0" y="0" width="600" height="180" fill="#e8d7b7" stroke="#947449" stroke-width="1.2" rx="4"/>
+    <text x="300" y="30" text-anchor="middle" font-family="serif" font-weight="bold" font-size="13" fill="#3b2b1b">पंचांच्या साक्षी व स्वाक्षरी (Panch Attestations)</text>
+    <line x1="20" y1="45" x2="580" y2="45" stroke="#ba9f77" stroke-width="1"/>
+    
+    <text x="30" y="75" font-family="serif" font-size="11" fill="#4d3a28">१. कान्होजी पाटील - मुकादम (साक्षीदार)</text>
+    <text x="30" y="105" font-family="serif" font-size="11" fill="#4d3a28">२. त्रिंबक कुलकर्णी - गाव लेखापाल (रुजू)</text>
+    <text x="30" y="135" font-family="serif" font-size="11" fill="#4d3a28">३. रामराव जोशी - धर्मअधिकारी (साक्षी)</text>
+
+    <text x="330" y="75" font-family="serif" font-size="11" fill="#4d3a28">४. सिधोजी जाधव - देशमुख पंच</text>
+    <text x="330" y="105" font-family="serif" font-size="11" fill="#4d3a28">५. भिकाजी शेठ वाणी - महाजन पंच</text>
+    <text x="330" y="135" font-family="serif" font-weight="bold" font-size="11" fill="#841b1b">अंतिम निर्णय: उभयपक्षी संमतीने मान्य</text>
+  </g>
+
+  <!-- Scribe note -->
+  <text x="100" y="940" font-family="serif" font-style="italic" font-size="13" fill="#695644">लेखक: बापूजी विनायक चिटणीस । हुजूर दफ्तर पुणे</text>
+</svg>
+

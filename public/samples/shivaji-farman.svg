@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="100%" height="100%">
+  <defs>
+    <!-- Paper texture & filter -->
+    <filter id="parchment-grunge" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="5" result="noise" />
+      <feDiffuseLighting in="noise" lighting-color="#f5e8cf" surfaceScale="2" result="light">
+        <feDistantLight azimuth="60" elevation="50" />
+      </feDiffuseLighting>
+      <feBlend mode="multiply" in="SourceGraphic" in2="light" />
+    </filter>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#4a3520" stop-opacity="0.35" />
+    </radialGradient>
+  </defs>
+
+  <!-- Parchment Base -->
+  <rect x="20" y="20" width="760" height="1060" rx="8" fill="#ecd9b6" stroke="#9e7b4e" stroke-width="3" />
+  <rect x="20" y="20" width="760" height="1060" rx="8" fill="url(#vignette)" />
+
+  <!-- Aged Paper Stains & Creases -->
+  <path d="M20 380 Q 400 375, 780 385" stroke="#ba9e74" stroke-width="1.5" stroke-opacity="0.6" stroke-dasharray="8,2" />
+  <path d="M20 740 Q 400 735, 780 742" stroke="#ba9e74" stroke-width="1.5" stroke-opacity="0.6" stroke-dasharray="8,2" />
+  <circle cx="210" cy="280" r="45" fill="#d2b88b" fill-opacity="0.35" />
+  <circle cx="620" cy="850" r="70" fill="#d2b88b" fill-opacity="0.3" />
+
+  <!-- Top Inscription & Chhatrapati Shivaji Maharaj Rajmudra (Royal Seal) -->
+  <g transform="translate(400, 130)">
+    <!-- Octagonal Red Seal -->
+    <polygon points="0,-60 42,-42 60,0 42,42 0,60 -42,42 -60,0 -42,-42" fill="#8e1b1b" stroke="#5a0e0e" stroke-width="3"/>
+    <polygon points="0,-52 36,-36 52,0 36,36 0,52 -36,36 -52,0 -36,-36" fill="none" stroke="#e0a96d" stroke-width="1.5" stroke-dasharray="3,1"/>
+    <!-- Seal Text (Devanagari Sanskrit motto) -->
+    <text text-anchor="middle" y="-20" font-family="serif" font-weight="bold" font-size="9" fill="#fdedd0">प्रतिपच्चंद्रलेखेव</text>
+    <text text-anchor="middle" y="-5" font-family="serif" font-weight="bold" font-size="9" fill="#fdedd0">वर्धिष्णुर्विश्ववंदिता</text>
+    <text text-anchor="middle" y="10" font-family="serif" font-weight="bold" font-size="9" fill="#fdedd0">शाहसूनोः शिवस्यैषा</text>
+    <text text-anchor="middle" y="25" font-family="serif" font-weight="bold" font-size="9" fill="#fdedd0">मुद्रा भद्राय राजते</text>
+  </g>
+
+  <!-- Title / Shreemant Invocation (श्री) in Modi Flourish -->
+  <path d="M380 230 C 400 200, 440 210, 420 235 C 410 245, 395 245, 410 260 C 425 275, 450 265, 440 280" fill="none" stroke="#2b231c" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="410" cy="215" r="3" fill="#2b231c" />
+
+  <!-- Cursive Modi Manuscript Lines (Authentic stroke simulation) -->
+  <g fill="none" stroke="#261e18" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Line 1: Header - Shree Rajmudra Birajate -->
+    <path d="M120 320 C 140 315, 180 325, 230 318 C 280 312, 330 325, 390 316 C 450 315, 520 322, 600 315 C 640 318, 680 314, 690 322" />
+    <path d="M135 320 Q 145 340, 160 320 Q 175 350, 190 320 Q 210 335, 240 318 Q 260 350, 290 318 Q 320 340, 360 318" />
+
+    <!-- Line 2: Kartavya Paramo Dharmah -->
+    <path d="M110 370 C 170 365, 260 372, 360 366 C 460 368, 560 362, 670 368" />
+    <path d="M120 370 Q 135 400, 150 370 Q 180 395, 210 368 Q 240 405, 270 368 Q 310 395, 340 368 Q 380 405, 420 368" />
+
+    <!-- Line 3: Rayates Konhatahi Upadrav Na Vhava -->
+    <path d="M115 425 C 190 420, 300 428, 430 422 C 530 420, 620 425, 680 422" />
+    <path d="M130 425 Q 160 460, 190 425 Q 230 455, 260 425 Q 290 470, 330 425 Q 380 460, 420 425 Q 470 465, 510 425" />
+
+    <!-- Line 4: Rayatechya Bhajichya Dethasahi Haat Na Lavava -->
+    <path d="M110 480 C 220 475, 340 484, 460 478 C 550 482, 630 476, 685 480" />
+    <path d="M125 480 Q 145 515, 175 480 Q 210 520, 245 480 Q 290 515, 330 480 Q 375 525, 415 480 Q 460 515, 500 480 Q 550 520, 590 480" />
+
+    <!-- Line 5: Gure Dhore Sanrakshit Rakhavit -->
+    <path d="M115 540 C 210 535, 320 542, 450 538 C 540 540, 620 536, 675 540" />
+    <path d="M130 540 Q 160 575, 195 540 Q 235 570, 270 540 Q 320 580, 360 540 Q 410 575, 450 540 Q 500 580, 540 540" />
+
+    <!-- Line 6: Karkoon & Hukumat Detail -->
+    <path d="M110 600 C 180 595, 280 602, 380 598 C 480 602, 570 596, 660 600" />
+    <path d="M125 600 Q 150 630, 180 600 Q 215 635, 250 600 Q 300 640, 340 600 Q 390 635, 430 600" />
+
+    <!-- Line 7: Suhur San Salasa Sabain -->
+    <path d="M115 660 C 200 655, 310 662, 420 658 C 500 662, 590 656, 650 660" />
+    <path d="M130 660 Q 160 690, 190 660 Q 230 695, 270 660 Q 320 700, 360 660 Q 410 695, 450 660" />
+
+    <!-- Line 8: Body of ordinance -->
+    <path d="M110 720 C 190 715, 290 722, 400 718 C 500 722, 580 716, 660 720" />
+    <path d="M130 720 Q 165 750, 195 720 Q 240 760, 280 720 Q 330 755, 370 720 Q 420 760, 460 720" />
+  </g>
+
+  <!-- Bottom Ratification & Mortab Seal (मोर्तब सूद) -->
+  <g transform="translate(560, 860)">
+    <!-- Circular Mortab Seal -->
+    <circle cx="0" cy="0" r="50" fill="#7a1414" stroke="#4a0808" stroke-width="2"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#dcb07a" stroke-width="1.2" stroke-dasharray="4,2"/>
+    <text text-anchor="middle" y="-6" font-family="serif" font-weight="bold" font-size="14" fill="#faedd9">मोर्तब</text>
+    <text text-anchor="middle" y="16" font-family="serif" font-weight="bold" font-size="12" fill="#faedd9">सूद</text>
+  </g>
+
+  <!-- Scribe verification tag at bottom left -->
+  <text x="120" y="940" font-family="serif" font-style="italic" font-size="14" fill="#544333">दस्तुर कारकून निळकंठ मोरेश्वर (Dastur Karkoon)</text>
+  <text x="120" y="965" font-family="serif" font-size="12" fill="#786350">राजगड हुजूर दफ्तर (Rajgad Huzur Daftar Archive)</text>
+</svg>
+

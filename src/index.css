@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-parchment-100 text-ink-dark font-body;
+  }
+}
+
+/* Custom scrollbars matching historical parchment aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4ecd9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfbc8b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b7a26f;
+}
+
